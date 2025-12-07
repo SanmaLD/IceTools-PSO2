@@ -1,0 +1,13 @@
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\obj\Debug\IceTool.csproj.AssemblyReference.cache
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\obj\Debug\IceTool.csproj.CoreCompileInputs.cache
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\bin\Debug\IceTool.dll
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\bin\Debug\IceTool.pdb
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\bin\Debug\Microsoft.WindowsAPICodePack.dll
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\bin\Debug\Microsoft.WindowsAPICodePack.Shell.dll
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\obj\Debug\IceTool.csproj.Up2Date
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\obj\Debug\IceTool.dll
+C:\Users\Sandika Maulana\source\repos\IceTool\IceTool\obj\Debug\IceTool.pdb
+D:\PSO2 Tweaker\Mod\Tools\IceTool\IceTool\obj\Debug\IceTool.csproj.AssemblyReference.cache
+D:\PSO2 Tweaker\Mod\Tools\IceTool\IceTool\obj\Debug\IceTool.csproj.CoreCompileInputs.cache
+D:\PSO2 Tweaker\Mod\Tools\IceTool\IceTool\obj\Debug\IceTool.dll
+D:\PSO2 Tweaker\Mod\Tools\IceTool\IceTool\obj\Debug\IceTool.pdb
